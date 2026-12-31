@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heavy Equipment Price Predictor</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <script src="/static/app.js" defer></script>
+</head>
+<body class="bg-body-tertiary">
+  <div class="container py-4 py-md-5">
+    <header class="mb-4">
+      <h1 class="h2 fw-bold mb-2">Heavy Equipment Price Predictor</h1>
+    </header>
+
+    <div id="error-banner" class="alert alert-danger mb-4" role="alert" hidden></div>
+
+    <main class="row g-4 align-items-start">
+      <!-- Left column: Progressive input form -->
+      <section class="col-12 col-lg-7">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body p-4">
+            <form id="predict-form">
+              <!-- Step 1: Always visible -->
+              <fieldset>
+                <legend class="float-none fs-6 fw-semibold mb-3">
+                  1. Machine Variant
+                </legend>
+
+                <div class="mb-1">
+                  <label for="variant" class="form-label fw-medium">
+                    Functional Classification <span class="text-danger">*</span>
+                  </label>
+                  <select
+                    id="variant"
+                    name="FunctionalClassification"
+                    class="form-select"
+                    required
+                  >
+                    <option value="">Loading variants...</option>
+                  </select>
+                  <div class="form-text">
+                    Select a machine classification to unlock the rest of the form.
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- Steps 2–3 + actions: Hidden & disabled until a variant is chosen -->
+              <fieldset id="form-details" hidden disabled>
+                <hr class="my-4" />
+
+                <fieldset class="mb-4">
+                  <legend class="float-none fs-6 fw-semibold mb-3">
+                    2. Machine Details
+                  </legend>
+
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <label for="manufacture-year" class="form-label fw-medium">
+                        Manufacture Year <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        id="manufacture-year"
+                        name="ManufactureYear"
+                        type="number"
+                        min="1900"
+                        step="1"
+                        placeholder="e.g. 2009"
+                        class="form-control"
+                        required
+                      />
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="hours-meter" class="form-label fw-medium">
+                        Operational Hours
+                        <span class="badge text-bg-light text-secondary border fw-normal ms-1">Optional</span>
+                      </label>
+                      <input
+                        id="hours-meter"
+                        name="OperationalHoursMeter"
+                        type="number"
+                        min="0"
+                        step="any"
+                        placeholder="Training median if blank"
+                        class="form-control"
+                      />
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="utilization-tier" class="form-label fw-medium">
+                        Utilization Tier
+                        <span class="badge text-bg-light text-secondary border fw-normal ms-1">Optional</span>
+                      </label>
+                      <select
+                        id="utilization-tier"
+                        name="UtilizationTier"
+                        class="form-select"
+                      >
+                        <option value="">Unspecified (default)</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                      </select>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="region-code" class="form-label fw-medium">
+                        Region
+                        <span class="badge text-bg-light text-secondary border fw-normal ms-1">Optional</span>
+                      </label>
+                      <select
+                        id="region-code"
+                        name="RegionCode"
+                        class="form-select"
+                      >
+                        <option value="">Unspecified (default)</option>
+                      </select>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <label for="transaction-date" class="form-label fw-medium">
+                        Transaction Date
+                        <span class="badge text-bg-light text-secondary border fw-normal ms-1">Optional</span>
+                      </label>
+                      <input
+                        id="transaction-date"
+                        name="TransactionDate"
+                        type="date"
+                        class="form-control"
+                      />
+                      <div class="form-text">Defaults to today if left blank.</div>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <hr class="my-4" />
+
+                <fieldset id="specs-section" class="mb-4">
+                  <legend class="float-none fs-6 fw-semibold mb-2">
+                    3. Configurable Specs
+                    <span class="badge text-bg-light text-secondary border fw-normal ms-1">Optional</span>
+                  </legend>
+                  <p id="specs-status" class="form-text mt-0 mb-3">
+                    Loading specs for this machine...
+                  </p>
+                  <div id="specs-grid" class="row g-3"></div>
+                </fieldset>
+
+                <div class="d-flex gap-2">
+                  <button id="submit-btn" type="submit" class="btn btn-primary px-4">
+                    Predict Price
+                  </button>
+                  <button id="reset-btn" type="reset" class="btn btn-outline-secondary">
+                    Reset
+                  </button>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right column: Prediction output -->
+      <section class="col-12 col-lg-5" aria-live="polite">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body p-4">
+            <h2 class="h5 fw-semibold mb-3">Estimate</h2>
+
+            <div id="result-empty" class="text-body-secondary">
+              <p class="mb-0">
+                Select a <strong>Functional Classification</strong>, fill in the details that appear, and click <strong>Predict Price</strong> to view the pricing estimate.
+              </p>
+            </div>
+
+            <div id="result-content" hidden>
+              <p id="result-variant" class="small text-body-secondary mb-3"></p>
+
+              <div class="p-3 rounded-3 bg-primary-subtle border border-primary-subtle mb-4">
+                <div class="small text-primary-emphasis fw-medium mb-1">
+                  Blended Predicted Price
+                </div>
+                <div id="result-price" class="display-6 fw-bold text-primary-emphasis">
+                  —
+                </div>
+              </div>
+
+              <h3 class="h6 fw-semibold mb-3">Model Breakdown</h3>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="small fw-medium">
+                    XGBoost
+                    <span id="xgb-weight" class="badge text-bg-light text-secondary border ms-1"></span>
+                  </span>
+                  <span id="xgb-price" class="small fw-semibold">—</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="XGBoost price" aria-valuemin="0" aria-valuemax="100">
+                  <div id="xgb-bar" class="progress-bar bg-primary"></div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="small fw-medium">
+                    LightGBM
+                    <span id="lgb-weight" class="badge text-bg-light text-secondary border ms-1"></span>
+                  </span>
+                  <span id="lgb-price" class="small fw-semibold">—</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="LightGBM price" aria-valuemin="0" aria-valuemax="100">
+                  <div id="lgb-bar" class="progress-bar bg-success"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="small fw-medium">
+                    HistGradientBoosting
+                    <span id="hgb-weight" class="badge text-bg-light text-secondary border ms-1"></span>
+                  </span>
+                  <span id="hgb-price" class="small fw-semibold">—</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="HistGradientBoosting price" aria-valuemin="0" aria-valuemax="100">
+                  <div id="hgb-bar" class="progress-bar bg-warning"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

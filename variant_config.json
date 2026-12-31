@@ -1,0 +1,3603 @@
+{
+  "Backhoe Loader - 0.0 to 14.0 Ft Standard Digging Depth": {
+    "defaults": {
+      "col1": "Two Wheel Drive",
+      "col3": "No",
+      "col4": "Standard",
+      "col5": "None or Unspecified",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col1": [
+        "Four Wheel Drive",
+        "Two Wheel Drive"
+      ],
+      "col3": [
+        "No",
+        "Yes"
+      ],
+      "col4": [
+        "Extended",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "DrivetrainType": [
+        "Hydrostatic",
+        "Powershift",
+        "Powershuttle",
+        "Standard"
+      ]
+    }
+  },
+  "Backhoe Loader - 14.0 to 15.0 Ft Standard Digging Depth": {
+    "defaults": {
+      "col1": "Two Wheel Drive",
+      "col3": "No",
+      "col4": "Standard",
+      "col5": "None or Unspecified",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col1": [
+        "Four Wheel Drive",
+        "Two Wheel Drive"
+      ],
+      "col3": [
+        "No",
+        "Yes"
+      ],
+      "col4": [
+        "Extended",
+        "Standard"
+      ],
+      "col5": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "DrivetrainType": [
+        "Autoshift",
+        "Hydrostatic",
+        "Powershift",
+        "Powershuttle",
+        "Standard"
+      ]
+    }
+  },
+  "Backhoe Loader - 15.0 to 16.0 Ft Standard Digging Depth": {
+    "defaults": {
+      "col1": "Two Wheel Drive",
+      "col3": "No",
+      "col4": "Extended",
+      "col5": "None or Unspecified",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col1": [
+        "Four Wheel Drive",
+        "Two Wheel Drive"
+      ],
+      "col3": [
+        "No",
+        "Yes"
+      ],
+      "col4": [
+        "Extended",
+        "Standard"
+      ],
+      "col5": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "DrivetrainType": [
+        "Autoshift",
+        "Hydrostatic",
+        "Powershift",
+        "Powershuttle",
+        "Standard"
+      ]
+    }
+  },
+  "Backhoe Loader - 16.0 + Ft Standard Digging Depth": {
+    "defaults": {
+      "col1": "Four Wheel Drive",
+      "col3": "No",
+      "col4": "Extended",
+      "col5": "None or Unspecified",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col1": [
+        "Four Wheel Drive",
+        "Two Wheel Drive"
+      ],
+      "col3": [
+        "No",
+        "Yes"
+      ],
+      "col4": [
+        "Extended",
+        "Standard"
+      ],
+      "col5": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "DrivetrainType": [
+        "Powershift",
+        "Powershuttle",
+        "Standard"
+      ]
+    }
+  },
+  "Backhoe Loader - Unidentified": {
+    "defaults": {
+      "col1": "Two Wheel Drive",
+      "col3": "No",
+      "col4": "Standard",
+      "col5": "None or Unspecified",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col1": [
+        "Four Wheel Drive",
+        "Two Wheel Drive"
+      ],
+      "col4": [
+        "Extended",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "DrivetrainType": [
+        "Powershift",
+        "Powershuttle",
+        "Standard"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 0.0 to 2.0 Metric Tons": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "None or Unspecified",
+      "col20": "Rubber",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "24 inch",
+        "27 inch",
+        "28 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "9' 7\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 11.0 to 12.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 2\"",
+        "11' 0\"",
+        "14' 1\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 5\"",
+        "9' 6\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 12.0 to 14.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "14 inch",
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "15' 9\"",
+        "6' 3\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 14.0 to 16.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 4\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 150.0 to 300.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS w AC"
+    },
+    "options": {
+      "col21": [
+        "31 inch",
+        "32 inch",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 16.0 to 19.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "15' 9\"",
+        "19' 8\"",
+        "6' 3\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "No",
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 19.0 to 21.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "33 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "15' 9\"",
+        "24' 3\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 2.0 to 3.0 Metric Tons": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "None or Unspecified",
+      "col20": "Rubber",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "28 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 6\"",
+        "11' 0\"",
+        "8' 6\"",
+        "9' 6\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 21.0 to 24.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS w AC"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "33 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "15' 9\"",
+        "6' 3\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Single",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 24.0 to 28.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "15' 9\"",
+        "19' 8\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Single",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 28.0 to 33.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS w AC"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "33 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "13' 10\"",
+        "13' 9\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 3.0 to 4.0 Metric Tons": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "None or Unspecified",
+      "col20": "Rubber",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "14 inch",
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "28 inch",
+        "30 inch",
+        "32 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "11' 0\"",
+        "6' 3\"",
+        "8' 2\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 300.0 + Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {}
+  },
+  "Hydraulic Excavator, Track - 33.0 to 40.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS w AC"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "33 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "13' 10\"",
+        "13' 7\"",
+        "15' 9\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 4.0 to 5.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Rubber",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "14 inch",
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "32 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 6\"",
+        "6' 3\"",
+        "8' 10\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 4.0 to 6.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col23": [
+        "Hydraulic",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 40.0 to 50.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "33 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "12' 8\"",
+        "15' 9\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 5.0 to 6.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Rubber",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "14 inch",
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "32 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 6\"",
+        "11' 0\"",
+        "6' 3\"",
+        "8' 2\"",
+        "8' 4\"",
+        "9' 5\"",
+        "9' 6\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 50.0 to 66.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 8\"",
+        "13' 10\"",
+        "13' 9\"",
+        "14' 1\"",
+        "15' 9\"",
+        "8' 10\"",
+        "8' 2\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 6.0 to 8.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "14 inch",
+        "15 inch",
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "25 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "31 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "6' 3\"",
+        "8' 10\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 66.0 to 90.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS w AC"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "20 inch",
+        "24 inch",
+        "26 inch",
+        "28 inch",
+        "30 inch",
+        "32 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 6\"",
+        "11' 0\"",
+        "11' 10\"",
+        "12' 10\"",
+        "12' 4\"",
+        "15' 4\"",
+        "6' 3\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 8.0 to 11.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "16 inch",
+        "18 inch",
+        "20 inch",
+        "22 inch",
+        "24 inch",
+        "26 inch",
+        "27 inch",
+        "28 inch",
+        "30 inch",
+        "32 inch",
+        "34 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "10' 2\"",
+        "10' 6\"",
+        "11' 10\"",
+        "12' 8\"",
+        "8' 2\"",
+        "8' 4\"",
+        "8' 6\"",
+        "9' 10\"",
+        "9' 6\"",
+        "9' 7\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col24": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - 90.0 to 150.0 Metric Tons": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS w AC"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "24 inch",
+        "26 inch",
+        "28 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "10' 10\"",
+        "11' 0\"",
+        "12' 10\"",
+        "None or Unspecified"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Hydraulic Excavator, Track - Unidentified": {
+    "defaults": {
+      "col10": "Standard",
+      "col16": "None or Unspecified",
+      "col20": "Steel",
+      "col21": "None or Unspecified",
+      "col22": "None or Unspecified",
+      "col23": "None or Unspecified",
+      "col24": "None or Unspecified",
+      "col25": "Double",
+      "CabinType": "EROPS"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col20": [
+        "Rubber",
+        "Steel"
+      ],
+      "col21": [
+        "30 inch",
+        "36 inch",
+        "None or Unspecified"
+      ],
+      "col22": [
+        "11' 0\"",
+        "9' 6\"",
+        "9' 8\"",
+        "None or Unspecified"
+      ],
+      "col23": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col25": [
+        "Double",
+        "Triple"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  },
+  "Motorgrader - 130.0 to 145.0 Horsepower": {
+    "defaults": {
+      "col1": "No",
+      "col6": "None or Unspecified",
+      "col7": "14'",
+      "col8": "None or Unspecified",
+      "col9": "No",
+      "col10": "Base + 1 Function",
+      "col11": "None or Unspecified",
+      "col12": "None or Unspecified",
+      "col13": "Yes",
+      "col14": "None or Unspecified",
+      "col15": "None or Unspecified",
+      "CabinType": "EROPS",
+      "DrivetrainType": "None or Unspecified"
+    },
+    "options": {
+      "col1": [
+        "All Wheel Drive",
+        "No"
+      ],
+      "col6": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col7": [
+        "12'",
+        "13'",
+        "14'",
+        "16'",
+        "None or Unspecified"
+      ],
+      "col8": [
+        "High Profile",
+        "Low Profile",
+        "None or Unspecified"
+      ],
+      "col9": [
+        "No",
+        "Variable"
+      ],
+      "col10": [
+        "Base + 1 Function",
+        "Base + 2 Function",
+        "Base + 3 Function"
+      ],
+      "col11": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col12": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col13": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col14": [
+        "None or Unspecified",
+        "Sideshift & Tip",
+        "Tip"
+      ],
+      "col15": [
+        "13\"",
+        "14\"",
+        "15.5\"",
+        "17.5\"",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "None or Unspecified",
+        "Powershift"
+      ]
+    }
+  },
+  "Motorgrader - 145.0 to 170.0 Horsepower": {
+    "defaults": {
+      "col1": "No",
+      "col6": "None or Unspecified",
+      "col7": "14'",
+      "col8": "None or Unspecified",
+      "col9": "No",
+      "col10": "Base + 1 Function",
+      "col11": "None or Unspecified",
+      "col12": "None or Unspecified",
+      "col13": "None or Unspecified",
+      "col14": "None or Unspecified",
+      "col15": "None or Unspecified",
+      "CabinType": "EROPS",
+      "DrivetrainType": "None or Unspecified"
+    },
+    "options": {
+      "col1": [
+        "All Wheel Drive",
+        "No"
+      ],
+      "col6": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col7": [
+        "12'",
+        "13'",
+        "14'",
+        "16'",
+        "<12'",
+        "None or Unspecified"
+      ],
+      "col8": [
+        "High Profile",
+        "Low Profile",
+        "None or Unspecified"
+      ],
+      "col9": [
+        "No",
+        "Variable"
+      ],
+      "col10": [
+        "Base + 1 Function",
+        "Base + 2 Function",
+        "Base + 3 Function",
+        "Base + 4 Function",
+        "Base + 5 Function",
+        "Base + 6 Function"
+      ],
+      "col11": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col12": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col13": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col14": [
+        "None or Unspecified",
+        "Sideshift & Tip",
+        "Tip"
+      ],
+      "col15": [
+        "13\"",
+        "14\"",
+        "15.5\"",
+        "17.5\"",
+        "20.5\"",
+        "23.1\"",
+        "23.5\"",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "AutoShift",
+        "None or Unspecified",
+        "Powershift"
+      ]
+    }
+  },
+  "Motorgrader - 170.0 to 200.0 Horsepower": {
+    "defaults": {
+      "col1": "No",
+      "col6": "None or Unspecified",
+      "col7": "14'",
+      "col8": "None or Unspecified",
+      "col9": "No",
+      "col10": "Base + 1 Function",
+      "col11": "None or Unspecified",
+      "col12": "Yes",
+      "col13": "Yes",
+      "col14": "None or Unspecified",
+      "col15": "None or Unspecified",
+      "CabinType": "EROPS w AC",
+      "DrivetrainType": "None or Unspecified"
+    },
+    "options": {
+      "col1": [
+        "All Wheel Drive",
+        "No"
+      ],
+      "col6": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col7": [
+        "12'",
+        "13'",
+        "14'",
+        "16'",
+        "None or Unspecified"
+      ],
+      "col8": [
+        "High Profile",
+        "Low Profile",
+        "None or Unspecified"
+      ],
+      "col9": [
+        "No",
+        "Variable"
+      ],
+      "col10": [
+        "Base + 1 Function",
+        "Base + 2 Function",
+        "Base + 3 Function",
+        "Base + 4 Function",
+        "Base + 5 Function",
+        "Base + 6 Function"
+      ],
+      "col11": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col12": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col13": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col14": [
+        "None or Unspecified",
+        "Sideshift & Tip",
+        "Tip"
+      ],
+      "col15": [
+        "13\"",
+        "14\"",
+        "15.5\"",
+        "17.5\"",
+        "20.5\"",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "AutoShift",
+        "None or Unspecified",
+        "Powershift"
+      ]
+    }
+  },
+  "Motorgrader - 200.0 + Horsepower": {
+    "defaults": {
+      "col1": "No",
+      "col6": "None or Unspecified",
+      "col7": "16'",
+      "col8": "None or Unspecified",
+      "col9": "No",
+      "col10": "Base + 1 Function",
+      "col11": "Yes",
+      "col12": "Yes",
+      "col13": "None or Unspecified",
+      "col14": "None or Unspecified",
+      "col15": "None or Unspecified",
+      "CabinType": "EROPS",
+      "DrivetrainType": "None or Unspecified"
+    },
+    "options": {
+      "col1": [
+        "All Wheel Drive",
+        "No"
+      ],
+      "col6": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col7": [
+        "12'",
+        "13'",
+        "14'",
+        "16'",
+        "None or Unspecified"
+      ],
+      "col8": [
+        "High Profile",
+        "Low Profile",
+        "None or Unspecified"
+      ],
+      "col10": [
+        "Base + 1 Function",
+        "Base + 4 Function"
+      ],
+      "col11": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col12": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col13": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col14": [
+        "None or Unspecified",
+        "Sideshift & Tip",
+        "Tip"
+      ],
+      "col15": [
+        "13\"",
+        "14\"",
+        "17.5\"",
+        "20.5\"",
+        "23.5\"",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "None or Unspecified",
+        "Powershift"
+      ]
+    }
+  },
+  "Motorgrader - 45.0 to 130.0 Horsepower": {
+    "defaults": {
+      "col1": "No",
+      "col6": "None or Unspecified",
+      "col7": "None or Unspecified",
+      "col8": "None or Unspecified",
+      "col9": "No",
+      "col10": "Base + 1 Function",
+      "col11": "None or Unspecified",
+      "col12": "None or Unspecified",
+      "col13": "Yes",
+      "col14": "None or Unspecified",
+      "col15": "None or Unspecified",
+      "CabinType": "EROPS",
+      "DrivetrainType": "None or Unspecified"
+    },
+    "options": {
+      "col1": [
+        "All Wheel Drive",
+        "No"
+      ],
+      "col6": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col7": [
+        "12'",
+        "13'",
+        "14'",
+        "16'",
+        "<12'",
+        "None or Unspecified"
+      ],
+      "col8": [
+        "High Profile",
+        "Low Profile",
+        "None or Unspecified"
+      ],
+      "col9": [
+        "No",
+        "Variable"
+      ],
+      "col10": [
+        "Base + 1 Function",
+        "Base + 2 Function",
+        "Base + 3 Function",
+        "Base + 4 Function"
+      ],
+      "col11": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col12": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col13": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col14": [
+        "None or Unspecified",
+        "Sideshift & Tip",
+        "Tip"
+      ],
+      "col15": [
+        "10\"",
+        "13\"",
+        "14\"",
+        "15.5\"",
+        "17.5\"",
+        "20.5\"",
+        "23.1\"",
+        "23.5\"",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "None or Unspecified",
+        "Powershift"
+      ]
+    }
+  },
+  "Skid Steer Loader - 1351.0 to 1601.0 Lb Operating Capacity": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "None or Unspecified",
+      "col18": "None or Unspecified",
+      "col19": "Standard",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ]
+    }
+  },
+  "Skid Steer Loader - 1601.0 to 1751.0 Lb Operating Capacity": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "Manual",
+      "col18": "None or Unspecified",
+      "col19": "Standard",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col18": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ]
+    }
+  },
+  "Skid Steer Loader - 1751.0 to 2201.0 Lb Operating Capacity": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "None or Unspecified",
+      "col18": "None or Unspecified",
+      "col19": "Standard",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col10": [
+        "Auxiliary",
+        "Standard"
+      ],
+      "col16": [
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col18": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col19": [
+        "High Flow",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Skid Steer Loader - 2201.0 to 2701.0 Lb Operating Capacity": {
+    "defaults": {
+      "col10": "Auxiliary",
+      "col16": "Manual",
+      "col18": "None or Unspecified",
+      "col19": "Standard",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col16": [
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col18": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 105.0 to 130.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "PAT",
+      "col28": "None or Unspecified",
+      "CabinType": "OROPS",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "VPAT"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Finger Tip",
+        "Lever",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Direct Drive",
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 130.0 to 160.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "PAT",
+      "col28": "None or Unspecified",
+      "CabinType": "OROPS",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "U",
+        "VPAT"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Finger Tip",
+        "Lever",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Direct Drive",
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 160.0 to 190.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "Semi U",
+      "col28": "None or Unspecified",
+      "CabinType": "EROPS w AC",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "Landfill",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "U",
+        "VPAT"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Finger Tip",
+        "Lever",
+        "None or Unspecified",
+        "Pedal"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Direct Drive",
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 190.0 to 260.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "Straight",
+      "col28": "None or Unspecified",
+      "CabinType": "OROPS",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "Landfill",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "U"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Finger Tip",
+        "Lever",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Direct Drive",
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 20.0 to 75.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "PAT",
+      "col28": "None or Unspecified",
+      "CabinType": "OROPS",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "VPAT"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Lever",
+        "None or Unspecified",
+        "Pedal"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Direct Drive",
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 260.0 + Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "Semi U",
+      "col28": "None or Unspecified",
+      "CabinType": "EROPS w AC",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "Coal",
+        "Landfill",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "U"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Lever",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Direct Drive",
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 75.0 to 85.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "PAT",
+      "col28": "None or Unspecified",
+      "CabinType": "OROPS",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "None or Unspecified",
+        "PAT",
+        "Straight",
+        "VPAT"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Finger Tip",
+        "Lever",
+        "None or Unspecified",
+        "Pedal"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Track Type Tractor, Dozer - 85.0 to 105.0 Horsepower": {
+    "defaults": {
+      "col10": "2 Valve",
+      "col12": "None or Unspecified",
+      "col27": "PAT",
+      "col28": "None or Unspecified",
+      "CabinType": "OROPS",
+      "DrivetrainType": "Standard"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col12": [
+        "Multi Shank",
+        "None or Unspecified",
+        "Single Shank"
+      ],
+      "col27": [
+        "Angle",
+        "None or Unspecified",
+        "PAT",
+        "Semi U",
+        "Straight",
+        "VPAT"
+      ],
+      "col28": [
+        "Differential Steer",
+        "Finger Tip",
+        "Lever",
+        "None or Unspecified",
+        "Pedal"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "DrivetrainType": [
+        "Hydrostatic",
+        "Powershift",
+        "Standard"
+      ]
+    }
+  },
+  "Wheel Loader - 0.0 to 40.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 100.0 to 110.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "15.5",
+        "17.5",
+        "20.5",
+        "26.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 1000.0 + Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {}
+  },
+  "Wheel Loader - 110.0 to 120.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "20.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 120.0 to 135.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "20.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "15.5",
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 135.0 to 150.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "20.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "15.5",
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 150.0 to 175.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "20.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 175.0 to 200.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "23.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 200.0 to 225.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "26.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 225.0 to 250.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "26.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col15": [
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 250.0 to 275.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "26.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 275.0 to 350.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "29.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "20.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 350.0 to 500.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col15": [
+        "17.5",
+        "23.5",
+        "26.5",
+        "29.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 40.0 to 60.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve"
+      ],
+      "col15": [
+        "20.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 500.0 to 1000.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col15": [
+        "17.5",
+        "23.5",
+        "26.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "None or Unspecified"
+      ],
+      "col30": [
+        "Command Control",
+        "Conventional"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 60.0 to 80.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "OROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "15.5",
+        "17.5",
+        "20.5",
+        "26.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "No Spin",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 80.0 to 90.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "15.5",
+        "17.5",
+        "23.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - 90.0 to 100.0 Horsepower": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "None or Unspecified",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col3": [
+        "None or Unspecified",
+        "Yes"
+      ],
+      "col10": [
+        "2 Valve",
+        "3 Valve",
+        "4 Valve"
+      ],
+      "col15": [
+        "15.5",
+        "17.5",
+        "20.5",
+        "23.5",
+        "None or Unspecified"
+      ],
+      "col16": [
+        "Hydraulic",
+        "Manual",
+        "None or Unspecified"
+      ],
+      "col29": [
+        "Limited Slip",
+        "Standard"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC",
+        "OROPS"
+      ],
+      "Forks": [
+        "None or Unspecified",
+        "Yes"
+      ]
+    }
+  },
+  "Wheel Loader - Unidentified": {
+    "defaults": {
+      "col3": "None or Unspecified",
+      "col10": "2 Valve",
+      "col15": "20.5",
+      "col16": "None or Unspecified",
+      "col29": "Standard",
+      "col30": "Conventional",
+      "CabinType": "EROPS w AC",
+      "Forks": "None or Unspecified"
+    },
+    "options": {
+      "col15": [
+        "20.5",
+        "23.5"
+      ],
+      "CabinType": [
+        "EROPS",
+        "EROPS w AC"
+      ]
+    }
+  }
+}
